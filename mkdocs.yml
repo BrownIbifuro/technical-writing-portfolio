@@ -52,6 +52,7 @@ nav:
 
   - User Guides:
       - Overview: user-guides/index.md
+      - ExpiryWatch User Guide: user-guides/expirywatch-user-guide.md
 
   - Technical Case Studies:
       - Overview: technical-case-studies/index.md
